@@ -1,0 +1,71 @@
+{
+  "description": "GLSL output captured before extracting glsl_emit.f; CPU byte-for-byte regression fixtures",
+  "legacy_compiler_sha256": "1d94faae37ab3e5444769a3ab7a6e58455f52fdedac02d6ac64b4054babd5327",
+  "fixtures": [
+    {
+      "file": "salon/minimal.forth",
+      "source_sha256": "bbec79bb9d06f98501a79e4ef0501d2ab73023c2ee01d096ffcd2743a48ea199",
+      "glsl_sha256": "6a90019c30bf59a13de1157aed8d92c3be482c5e2643f517b3326e74f2f5ca25"
+    },
+    {
+      "file": "salon/simple-gradient.forth",
+      "source_sha256": "0f044da0abb8aabed6bbbe0fecae23e80af0c48e98f3755ce25f1f0dfab18283",
+      "glsl_sha256": "9da6f2655e49756c8ad6cbe542d3c6efa058f56f7ed40d3aa103d6b651db5233"
+    },
+    {
+      "file": "salon/lightdrop.forth",
+      "source_sha256": "f4eaeefe8157989e30c4fbc9573f7a1cf73eecc53482bd156081f9ab22c80f76",
+      "glsl_sha256": "44de1117f10f49f151f89754c68bf38c5cbdaf98ad45eef460d2094d1dd7f124"
+    },
+    {
+      "file": "salon/candy.forth",
+      "source_sha256": "0fa1abe50f90ae1752f26acf889e48f9df46f27a542a77174e7a70599431d6a7",
+      "glsl_sha256": "1d110291a9a590e16e1eb64f3bb6d6c1d2108f8e67df486d278d6051653d0536"
+    },
+    {
+      "file": "salon/invaders.forth",
+      "source_sha256": "e5e77ebf4674719a45552730b0fa82c7cf0f7c2fae29afa2f5e68a0ea3df3d0f",
+      "glsl_sha256": "c3d83effc448519199d994ab028dc9cd689ad88c5aa0b7e4a9e6db3dbe1ba48c"
+    },
+    {
+      "file": "salon/torus.forth",
+      "source_sha256": "bd7ac404fa4f815f1ccba7edfd033e968266e818322332f59d43a958703e283c",
+      "glsl_sha256": "ed243e685b3aea0d85fcbc09a0d95e5f1935f30e5668831300e61f3f4d4f64b8"
+    },
+    {
+      "file": "salon/planet.forth",
+      "source_sha256": "e75a54ce1908256aa0e34d30589344d59d6d4b251420f8eed07ceb456359bda3",
+      "glsl_sha256": "e8d7865eb6fd90257b0696e82ae29d9d2f3f7e89af484720e82b9e15e4c58460"
+    },
+    {
+      "file": "salon/amiga.forth",
+      "source_sha256": "d338db34e7ebd8fd175325f6d295594f3ca7c6278b0ac16acf97c2c2209cb897",
+      "glsl_sha256": "4312e3db8ee6497b73a380bea88ce8dce86ecdf9f3ab334efa25eecb414a8071"
+    },
+    {
+      "file": "salon/kolovrat.forth",
+      "source_sha256": "2fbbccb84628043d21839cc45c2ae8ab25e765bc04ba60cba09b31f01bee04a8",
+      "glsl_sha256": "741ceda949d2f7c64c690318c6cc96c5454ee05d08acd3a7c093ae6d5131a594"
+    },
+    {
+      "file": "salon/basic-gauss-map.forth",
+      "source_sha256": "7af77069f52da9c354cb96b1c6b93b4d1d91d4b9f90eb6d1b1a7c156cb8f9b55",
+      "glsl_sha256": "1ad7298f1f57f72d1b67cdf4499586e39269fa5840e9a8a947a95d6332799cea"
+    },
+    {
+      "file": "salon/sea-change.forth",
+      "source_sha256": "bfb07590519b4b30b3fa433d6139d1fa5f19ea606c0fd639e944aaacbb575786",
+      "glsl_sha256": "866802d78bbb824cd589d6e496d42357e4e257235264e64ebb8cee31ad26782b"
+    },
+    {
+      "file": "salon/signal-flags-oboe.forth",
+      "source_sha256": "f4354e10d346f7e7d8ebc03bd01362af2020a14e170ac1c35b8eed0a43a6ba91",
+      "glsl_sha256": "d9262cee7a610f67162c1a4c8b22c8fb09d8b8700dd82744e36d8bb9dba08e4c"
+    },
+    {
+      "file": "larson.forth",
+      "source_sha256": "2499d87ab37653255fb6f49d2f05e9673587f075b8f243d4ad2a86febeef596c",
+      "glsl_sha256": "046316a1fc50317c4334726b5467156181f3f37687c1a7cc9f9b9b9bca6ff193"
+    }
+  ]
+}
